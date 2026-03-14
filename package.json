@@ -1,8 +1,17 @@
 {
-  "name": "empty-mcp",
-  "version": "0.0.1",
+  "name": "tinyman-mcp",
+  "version": "0.1.0",
   "type": "module",
+  "description": "MCP server for the Tinyman DEX on Algorand",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/*.test.js"
+  },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0"
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@tinymanorg/tinyman-js-sdk": "^5.1.4",
+    "algosdk": "^3.5.2",
+    "zod": "^3.23.0"
   }
 }

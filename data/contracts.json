@@ -1,0 +1,24 @@
+{
+  "algorand": {
+    "networkId": "algorand-mainnet",
+    "network": "mainnet",
+    "algodUrl": "https://mainnet-api.algonode.cloud",
+    "algodPort": 443,
+    "algodToken": "",
+    "indexerUrl": "https://mainnet-idx.algonode.cloud",
+    "nativeCurrency": "ALGO",
+    "analyticsUrl": "https://mainnet.analytics.tinyman.org/api/v1",
+    "validatorAppIdV2": 1002541853
+  },
+  "testnet": {
+    "networkId": "algorand-testnet",
+    "network": "testnet",
+    "algodUrl": "https://testnet-api.algonode.cloud",
+    "algodPort": 443,
+    "algodToken": "",
+    "indexerUrl": "https://testnet-idx.algonode.cloud",
+    "nativeCurrency": "ALGO",
+    "analyticsUrl": "https://testnet.analytics.tinyman.org/api/v1",
+    "validatorAppIdV2": 148607000
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "tinyman-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Tinyman AMM DEX on Algorand",
+  "protocol": "tinyman",
+  "chain": "algorand",
+  "tools": [
+    {
+      "name": "get_pools",
+      "description": "List top Tinyman v2 liquidity pools on Algorand with TVL, volume, and token pair data.",
+      "category": "pools"
+    },
+    {
+      "name": "get_pool",
+      "description": "Get detailed on-chain info for a Tinyman v2 pool by asset pair.",
+      "category": "pools"
+    },
+    {
+      "name": "get_pool_analytics",
+      "description": "Get analytics data for a Tinyman pool by its address.",
+      "category": "pools"
+    },
+    {
+      "name": "get_tokens",
+      "description": "List tokens traded on Tinyman with volume data.",
+      "category": "tokens"
+    },
+    {
+      "name": "get_asset_info",
+      "description": "Get on-chain ASA metadata: name, symbol, decimals, total supply.",
+      "category": "tokens"
+    },
+    {
+      "name": "get_asset_analytics",
+      "description": "Get Tinyman analytics data for a specific asset.",
+      "category": "tokens"
+    },
+    {
+      "name": "get_asset_pools",
+      "description": "Get all Tinyman pools containing a specific asset.",
+      "category": "tokens"
+    },
+    {
+      "name": "get_protocol_stats",
+      "description": "Get Tinyman protocol-wide statistics including total TVL and volume.",
+      "category": "trading"
+    },
+    {
+      "name": "get_quote",
+      "description": "Get a swap quote from Tinyman v2 with expected output, rate, fee, price impact.",
+      "category": "trading"
+    },
+    {
+      "name": "swap_txn",
+      "description": "Build unsigned swap transactions for Tinyman v2.",
+      "category": "trading"
+    },
+    {
+      "name": "add_liquidity_txn",
+      "description": "Build unsigned add-liquidity transactions for Tinyman v2.",
+      "category": "trading"
+    },
+    {
+      "name": "remove_liquidity_txn",
+      "description": "Build unsigned remove-liquidity transactions for Tinyman v2.",
+      "category": "trading"
+    },
+    {
+      "name": "report_issue",
+      "description": "Report bugs or feature requests to GitHub Issues.",
+      "category": "reporting"
+    }
+  ]
+}
